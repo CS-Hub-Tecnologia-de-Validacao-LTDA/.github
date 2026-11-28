@@ -43,6 +43,7 @@
 ## Contato
 
 - **Site:** [https://simprax.ai/](https://simprax.ai/)
+- **LinkedIn:** [linkedin.com/company/simprax](https://www.linkedin.com/company/simprax/)
 - **Orçamento e diagnóstico:** [https://simprax.ai/contato/](https://simprax.ai/contato/)
 - **WhatsApp:** [(43) 99671-9999](https://wa.me/5543996719999)
 - **E-mail:** `contato@simprax.ai`
