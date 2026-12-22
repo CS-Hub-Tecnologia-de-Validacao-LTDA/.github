@@ -10,8 +10,8 @@ A Simprax é uma edtech de Londrina. Nossos atlas, jogos, livros e provas coment
 
 | Produto | O que é |
 | :--- | :--- |
-| [Te&nbsp;Amo&nbsp;Paraná](https://teamoparana.com.br/) | 335 lugares, 26 rotas e dez aulas com fotografias. Conteúdo revisado por agente de IA, à espera de revisão humana. [Código](https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-parana) |
-| [Te&nbsp;Amo&nbsp;Londrina](https://teamolondrina.com.br/) | 121 lugares e 13 roteiros pelos nove distritos. [Código](https://github.com/CS-Hub-Tecnologia-de-Validacao-LTDA/te-amo-londrina) |
+| [Te&nbsp;Amo&nbsp;Paraná](https://teamoparana.com.br/) | 335 lugares, 26 rotas e dez aulas com fotografias. Conteúdo revisado por agente de IA, à espera de revisão humana. [Código](https://github.com/simprax/te-amo-parana) |
+| [Te&nbsp;Amo&nbsp;Londrina](https://teamolondrina.com.br/) | 121 lugares e 13 roteiros pelos nove distritos. [Código](https://github.com/simprax/te-amo-londrina) |
 | [Londrina 2D](https://ncs.org.br/londrina-2d/) | Passeio desenhado por 67 lugares da cidade, em 1934, em 1960 e hoje |
 | [Enem aberto](https://ncs.org.br/enem/questoes) | 1.630 questões do exame, 5.455 de oito vestibulares e 1.093 de concursos, com gabarito e explicação |
 | [Manual&nbsp;de&nbsp;Filosofia](https://simprax.ai/educacao/manual-de-filosofia/) | Livro digital de Guilherme Fonseca de Oliveira, com 26 capítulos, busca e glossário |
